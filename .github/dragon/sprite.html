@@ -1,0 +1,6 @@
+<body><script type="module">
+import * as T from './three.module.js';import {dragon,studio} from './model.js';import {view} from './view.js';
+const W=560,H=448,N=18,{r,s,cam}=studio(W*2,H*2,view);const c=document.createElement('canvas');c.width=W*N;c.height=H;const g=c.getContext('2d');g.imageSmoothingQuality='high';const mouth=[];
+for(let i=0;i<N;i++){const d=dragon(i/N);s.add(d);r.render(s,cam);g.drawImage(r.domElement,i*W,0,W,H);const v=new T.Vector3();d.userData.mouth.getWorldPosition(v);v.project(cam);mouth.push([(v.x+1)/2,(1-v.y)/2]);s.remove(d);r.renderLists.dispose()}
+const o=document.createElement('pre');o.id='o';o.textContent=JSON.stringify({w:W,h:H,frames:N,mouth:[0,1].map(k=>+(mouth.reduce((a,m)=>a+m[k],0)/N).toFixed(4)),data:c.toDataURL('image/webp',.86)});document.body.replaceChildren(o)
+</script></body>

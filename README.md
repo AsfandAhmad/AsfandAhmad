@@ -39,8 +39,8 @@ I'm an **AI-native engineer** and Computer Science student at **FAST NUCES**, gr
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AsfandAhmad/AsfandAhmad/output/github-dragon-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/AsfandAhmad/AsfandAhmad/output/github-dragon.svg" width="100%" alt="A fire-breathing dragon eating my contribution graph"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AsfandAhmad/AsfandAhmad/output/dragon-3d-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/AsfandAhmad/AsfandAhmad/output/dragon-3d.svg" width="100%" alt="A 3D dragon burning through my contribution graph"/>
 </picture>
 
 <a href="mailto:mrasfandahmed@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Got an idea? Let's build it."/></a>
