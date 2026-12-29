@@ -19,7 +19,7 @@ I'm an **AI-native engineer** and Computer Science student at **FAST NUCES**, gr
 <h3><img src="./assets/head-projects.svg" width="100%" alt="My projects"/></h3>
 
 <p align="center">
-  <a href="https://github.com/AsfandAhmad/rag-academic-library"><img src="./assets/card-maktab.svg" width="49%" alt="Maktab e Kamil: ask your PDFs anything, with book and page citations"/></a>
+  <a href="https://github.com/AsfandAhmad/rag-academic-library"><img src="./assets/card-maktab-e-hikmat.svg" width="49%" alt="Maktab e Hikmat: ask your PDFs anything, with book and page citations"/></a>
   <a href="https://github.com/AsfandAhmad/Learning_Management_system"><img src="./assets/card-nexlern.svg" width="49%" alt="NexLern LMS: courses, quizzes and grading"/></a>
   <a href="https://github.com/AsfandAhmad/PhotoRevive"><img src="./assets/card-photorevive.svg" width="49%" alt="PhotoRevive: restores old and scratched photos"/></a>
   <a href="https://github.com/AsfandAhmad/Parallel-Vision"><img src="./assets/card-parallel.svg" width="49%" alt="Parallel Vision: image filters 4.21x faster on 12 threads"/></a>
