@@ -1,201 +1,115 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B0000,35:B91C1C,70:EF4444,100:FF6B00&height=220&section=header&text=Asfand%20Ahmad&fontSize=52&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=Software%20Development%20%7C%20AI%20%7C%20Systems%20Design&descSize=20&descAlignY=56&descAlign=50" />
-
-<h1 align="center">Asfand Ahmad <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32"/></h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FBBF24,30:FB923C,65:EA580C,100:B91C1C&height=240&section=header&text=ASFAND%20AHMED&fontSize=68&fontColor=FFF8F2&stroke=7E1313&strokeWidth=2&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20and%20AI%20Engineer&descSize=22&descAlignY=58" width="100%" alt="Asfand Ahmed, Full-Stack and AI Engineer"/>
 
 <p align="center">
-  <strong>CS Student @ FAST-NUCES &nbsp;·&nbsp; Passionate Builder</strong><br/>
-  <em>Crafting efficient, scalable software — from systems to intelligent apps</em>
+  <a href="https://asfandahmedportfolio.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Barlow+Condensed&weight=700&size=30&duration=2800&pause=900&color=EA580C&center=true&vCenter=true&width=720&height=50&lines=Computer+Science+at+FAST+NUCES;I+build+full-stack+web+apps;I+build+AI+that+cites+its+sources;Always+learning%2C+always+building" alt="Computer Science at FAST NUCES. I build full-stack web apps and AI tools."/></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=20&pause=1000&color=EF4444&center=true&vCenter=true&width=1000&lines=Computer+Science+Student+%40+FAST-NUCES;Full-Stack+Dev+%7C+AI+Explorer+%7C+Systems+Thinker;Built+a+Steam+Recommender%2C+LMS+%26+more...;Always+Learning%2C+Always+Shipping+%F0%9F%94%A5;Open-Source+Contributor+%26+Problem+Solver" alt="Typing SVG"/>
+  <a href="https://asfandahmedportfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-EA580C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/asfand-ahmed-91b210278"><img src="https://img.shields.io/badge/LinkedIn-C2410C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/Asfand-Ahmed/"><img src="https://img.shields.io/badge/LeetCode-B91C1C?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+  <a href="https://www.kaggle.com/asfandahmed098765"><img src="https://img.shields.io/badge/Kaggle-9B1C1C?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
+  <a href="mailto:mrasfandahmed@gmail.com"><img src="https://img.shields.io/badge/Email-7E1313?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/asfand-ahmed-91b210278">
-    <img src="https://img.shields.io/badge/LinkedIn-Asfand_Ahmed-B91C1C?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>&nbsp;
-  <a href="https://github.com/AsfandAhmad">
-    <img src="https://img.shields.io/badge/GitHub-AsfandAhmad-B91C1C?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>&nbsp;
-  <a href="https://leetcode.com/u/Asfand-Ahmed/">
-    <img src="https://img.shields.io/badge/LeetCode-Asfand--Ahmed-B91C1C?style=for-the-badge&logo=leetcode&logoColor=white"/>
-  </a>&nbsp;
-  <a href="https://personalized-portfolio-khaki.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Live-B91C1C?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>&nbsp;
-  <a href="mailto:mrasfandahmed@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-B91C1C?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=AsfandAhmad&label=Profile+Views&color=B91C1C&style=for-the-badge" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=AsfandAhmad&label=Profile+views&color=EA580C&style=flat-square" alt="Profile views"/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:7B0000,100:1a0000&height=4&section=header"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FBBF24,35:EA580C,70:B91C1C,100:7E1313&height=4" width="100%" alt=""/>
 
-## 🔥 About Me
+## 👋 About me
 
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="220" alt="coding gif"/>
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="240" alt="Animated person coding"/>
 
-I'm a **CS student at FAST-NUCES** passionate about **software development, AI, and systems design**. I focus on building **efficient and scalable solutions** — from full-stack web apps to AI-integrated systems.
+I'm a Computer Science student at **FAST NUCES**, focused on backend development and AI-powered products.
 
-I believe in continuous learning, clean architecture, and shipping things that actually work.
+- 🎓 BS Computer Science, expected 2027
+- 🔭 Mastering advanced backend systems, system design and cloud deployment
+- 🤝 Open to internships, junior roles, hackathons and open source
+- 📫 Reach me at **mrasfandahmed@gmail.com**
 
 <br clear="right"/>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:7B0000,100:1a0000&height=4&section=header"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FBBF24,35:EA580C,70:B91C1C,100:7E1313&height=4" width="100%" alt=""/>
 
-## ✨ Profile Snapshot
-
-| | |
-|:---|:---|
-| 🎓 **Education** | CS @ FAST-NUCES |
-| 🔥 **Primary Focus** | Software Development · AI · Systems Design |
-| 🌐 **Stack** | Python · C++ · JS · React · Node · Flutter · Django |
-| 🧩 **Approach** | Efficient · Scalable · Clean Architecture |
-| 🌍 **Portfolio** | [personalized-portfolio-khaki.vercel.app](asfandahmedportfolio.vercel.app) |
-| 📫 **Contact** | mrasfandahmed@gmail.com |
-
----
-
-## 🎯 Current Focus
-
-- Building **efficient and scalable** full-stack applications
-- Exploring **AI and intelligent systems** integrations
-- Contributing to **open-source** and improving continuously
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:7B0000,100:1a0000&height=4&section=header"/>
-
-## 🛠️ Skills & Tools
+## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,react,nodejs,express,mongodb,postgresql,sqlite,flutter,django,html,css,tailwind,git,linux,figma,azure" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,cpp,c,react,nextjs,tailwind,threejs,flutter&theme=light" alt="Python, JavaScript, TypeScript, C++, C, React, Next.js, Tailwind, Three.js, Flutter"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,postgres,mongodb,mysql,supabase,firebase,docker,git,linux&theme=light" alt="Node.js, Express, Django, FastAPI, PostgreSQL, MongoDB, MySQL, Supabase, Firebase, Docker, Git, Linux"/>
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FBBF24,35:EA580C,70:B91C1C,100:7E1313&height=4" width="100%" alt=""/>
 
-## 🌟 What I Build
+## 🚀 Featured projects
 
-<table style="width:100%; text-align:center; border-collapse:collapse;">
+<table width="100%">
   <tr>
-    <td valign="top" width="50%">
-      <strong>🔧 Engineering</strong>
-      <ul style="list-style:none; padding:0; margin:0;">
-        <li style="white-space: nowrap;">⚙️ Full-stack web applications</li>
-        <li style="white-space: nowrap;">📱 Cross-platform mobile apps (Flutter)</li>
-        <li style="white-space: nowrap;">🗄️ Database design & optimization</li>
-        <li style="white-space: nowrap;">🔌 REST APIs & backend systems</li>
-      </ul>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AsfandAhmad/rag-academic-library">Maktab e Kamil</a></h3>
+      <p>A digital library that answers questions from your own PDFs and cites the book and page for every answer.</p>
+      <p><img src="https://img.shields.io/badge/Python-EA580C?style=flat-square" alt="Python"/> <img src="https://img.shields.io/badge/FastAPI-C2410C?style=flat-square" alt="FastAPI"/> <img src="https://img.shields.io/badge/React-B91C1C?style=flat-square" alt="React"/> <img src="https://img.shields.io/badge/RAG-7E1313?style=flat-square" alt="RAG"/></p>
     </td>
-    <td valign="top" width="50%">
-      <strong>🧠 Intelligence</strong>
-      <ul style="list-style:none; padding:0; margin:0;">
-        <li style="white-space: nowrap;">🤖 AI-integrated applications</li>
-        <li style="white-space: nowrap;">📊 Data pipelines & processing</li>
-        <li style="white-space: nowrap;">🧪 Systems design & architecture</li>
-        <li style="white-space: nowrap;">🌱 Open-source contributions</li>
-      </ul>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AsfandAhmad/Learning_Management_system">NexLern LMS</a></h3>
+      <p>A learning platform with separate student, instructor and admin experiences. <a href="https://learning-management-system-peach-kappa.vercel.app">Live demo</a></p>
+      <p><img src="https://img.shields.io/badge/JavaScript-EA580C?style=flat-square" alt="JavaScript"/> <img src="https://img.shields.io/badge/MySQL-C2410C?style=flat-square" alt="MySQL"/></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AsfandAhmad/PhotoRevive">PhotoRevive</a></h3>
+      <p>Restores old, scratched and faded photos with a PyTorch model. Team project.</p>
+      <p><img src="https://img.shields.io/badge/PyTorch-EA580C?style=flat-square" alt="PyTorch"/> <img src="https://img.shields.io/badge/FastAPI-C2410C?style=flat-square" alt="FastAPI"/> <img src="https://img.shields.io/badge/React-B91C1C?style=flat-square" alt="React"/> <img src="https://img.shields.io/badge/Docker-7E1313?style=flat-square" alt="Docker"/></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AsfandAhmad/Parallel-Vision">Parallel Vision</a></h3>
+      <p>Image filters in C and OpenMP, 4.21× faster on 12 threads for a 400-megapixel image. Team project.</p>
+      <p><img src="https://img.shields.io/badge/C-EA580C?style=flat-square" alt="C"/> <img src="https://img.shields.io/badge/OpenMP-C2410C?style=flat-square" alt="OpenMP"/> <img src="https://img.shields.io/badge/FastAPI-B91C1C?style=flat-square" alt="FastAPI"/></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AsfandAhmad/SyncCanvas">SyncCanvas</a></h3>
+      <p>A real-time canvas where several people draw and write together. Team project.</p>
+      <p><img src="https://img.shields.io/badge/TypeScript-EA580C?style=flat-square" alt="TypeScript"/> <img src="https://img.shields.io/badge/Next.js-C2410C?style=flat-square" alt="Next.js"/> <img src="https://img.shields.io/badge/WebSocket-B91C1C?style=flat-square" alt="WebSocket"/></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AsfandAhmad/SteamGamesRecommender">Steam Recommender</a></h3>
+      <p>Suggests Steam games from your preferences and reviews using TF-IDF.</p>
+      <p><img src="https://img.shields.io/badge/Python-EA580C?style=flat-square" alt="Python"/> <img src="https://img.shields.io/badge/Flask-C2410C?style=flat-square" alt="Flask"/> <img src="https://img.shields.io/badge/Streamlit-B91C1C?style=flat-square" alt="Streamlit"/></p>
     </td>
   </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FBBF24,35:EA580C,70:B91C1C,100:7E1313&height=4" width="100%" alt=""/>
 
-## 🌐 Connect
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/asfand-ahmed-91b210278" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-1a0000?style=for-the-badge&logo=linkedin&logoColor=EF4444"/>
-  </a>
-  <a href="https://github.com/AsfandAhmad">
-    <img src="https://img.shields.io/badge/GitHub-1a0000?style=for-the-badge&logo=github&logoColor=EF4444"/>
-  </a>
-  <a href="https://leetcode.com/u/Asfand-Ahmed/">
-    <img src="https://img.shields.io/badge/LeetCode-1a0000?style=for-the-badge&logo=leetcode&logoColor=EF4444"/>
-  </a>
-  <a href="https://personalized-portfolio-khaki.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-1a0000?style=for-the-badge&logo=vercel&logoColor=EF4444"/>
-  </a>
-  <a href="mailto:mrasfandahmed@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1a0000?style=for-the-badge&logo=gmail&logoColor=EF4444"/>
-  </a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:7B0000,100:1a0000&height=4&section=header"/>
-
-## 📊 GitHub Statistics
+## 📊 GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AsfandAhmad&show_icons=true&theme=dark&title_color=EF4444&icon_color=FF6B00&text_color=FCA5A5&bg_color=0a0000" alt="GitHub Stats"/>
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=AsfandAhmad&layout=compact&theme=dark&title_color=EF4444&text_color=FCA5A5&bg_color=0a0000" alt="Top Languages"/>
+  <img src="https://streak-stats.demolab.com/?user=AsfandAhmad&background=FFF8F2&border=FDBA74&stroke=FDBA74&ring=EA580C&fire=B91C1C&currStreakNum=2A1A16&sideNums=B91C1C&currStreakLabel=EA580C&sideLabels=7E1313&dates=2A1A16&border_radius=18" alt="Total contributions, current streak and longest streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AsfandAhmad&theme=dark&ring=EF4444&fire=FF6B00&currStreakLabel=FF6B00&background=0a0000&sideLabels=FCA5A5&dates=FCA5A5&sideNums=EF4444&currStreakNum=B91C1C&border=7B0000" alt="GitHub Streak"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AsfandAhmad&bg_color=FFF8F2&color=7E1313&title_color=B91C1C&line=EA580C&point=B91C1C&area=true&area_color=FB923C&hide_border=true&radius=18&custom_title=My%20last%2031%20days" width="100%" alt="Contributions over the last 31 days"/>
 </p>
-
----
-
-## 📌 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/AsfandAhmad/SteamGamesRecommender">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=AsfandAhmad&repo=SteamGamesRecommender&theme=dark&title_color=EF4444&icon_color=FF6B00&text_color=FCA5A5&bg_color=0a0000&border_color=7B0000" alt="Steam Recommender"/>
-  </a>
-  <a href="https://github.com/AsfandAhmad/Learning_Management_system">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=AsfandAhmad&repo=Learning_Management_system&theme=dark&title_color=EF4444&icon_color=FF6B00&text_color=FCA5A5&bg_color=0a0000&border_color=7B0000" alt="LMS"/>
-  </a>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AsfandAhmad&theme=solarized" width="48%" alt="Top languages by repository"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AsfandAhmad&theme=solarized" width="48%" alt="Top languages by commit"/>
 </p>
 
----
-
-## 📈 Contributions
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AsfandAhmad&bg_color=0a0000&color=EF4444&line=B91C1C&point=FF6B00&area=true&area_color=7B0000&hide_border=false&border_color=B91C1C" alt="Activity Graph"/>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:7B0000,50:B91C1C,100:EF4444&height=3&section=header"/>
-
-## 💡 Quote
-
-> *"Code is like lightning: powerful, precise, and illuminating."*
->
-> — Asfand Ahmad 🔥
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:7B0000,50:B91C1C,100:EF4444&height=3&section=header"/>
-
-## 🐍 Contribution Snake
+## 🐍 Contribution snake
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AsfandAhmad/AsfandAhmad/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AsfandAhmad/AsfandAhmad/output/github-snake.svg"/>
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/AsfandAhmad/AsfandAhmad/output/github-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/AsfandAhmad/AsfandAhmad/output/github-snake.svg" width="100%" alt="A snake eating my contribution graph"/>
   </picture>
 </p>
 
----
+<p align="center"><b>Thanks for stopping by. <a href="https://asfandahmedportfolio.vercel.app">See the full portfolio →</a></b></p>
 
-## 🤝 Open To
-
-- 🔥 **Software engineering internships** and junior developer roles
-- 🤖 **AI/ML projects** and research collaborations
-- 🧪 **Hackathons** and collaborative product builds
-- 🌱 **Open-source** contributions and community work
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:7B0000,100:1a0000&height=4&section=header"/>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/asfand-ahmed-91b210278">
-    <img src="https://img.shields.io/badge/Let's_Connect-LinkedIn-B91C1C?style=flat-square&logo=linkedin&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://personalized-portfolio-khaki.vercel.app/">
-    <img src="https://img.shields.io/badge/Visit_Portfolio-Vercel-B91C1C?style=flat-square&logo=vercel&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center"><i>Thanks for visiting — let's build something great 🔥</i></p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B0000,35:B91C1C,70:EF4444,100:FF6B00&height=130&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FBBF24,30:FB923C,65:EA580C,100:B91C1C&height=130&section=footer" width="100%" alt=""/>
