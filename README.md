@@ -10,13 +10,13 @@
 
 <h3><img src="./assets/head-how.svg" width="100%" alt="How I build"/></h3>
 
-<img src="./assets/loop.svg" width="100%" alt="I frame the problem, AI drafts, I judge the result, we ship. Then the loop runs again."/>
+<img src="./assets/loop.svg" width="100%" alt="I frame the problem, AI drafts, I judge the result, I launch. Then the loop runs again."/>
 
 I'm an **AI-native engineer** and Computer Science student at **FAST NUCES**, graduating in 2027. AI is part of how I build and part of what I build. The judgement stays mine.
 
 **Open to internships, junior roles and hackathons:** [mrasfandahmed@gmail.com](mailto:mrasfandahmed@gmail.com)
 
-<h3><img src="./assets/head-builds.svg" width="100%" alt="Things I shipped"/></h3>
+<h3><img src="./assets/head-builds.svg" width="100%" alt="My projects"/></h3>
 
 <p align="center">
   <a href="https://github.com/AsfandAhmad/rag-academic-library"><img src="./assets/card-maktab.svg" width="49%" alt="Maktab e Kamil: ask your PDFs anything, with book and page citations"/></a>
